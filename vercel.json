@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/", "destination": "/api/bots" },
+    { "source": "/bots", "destination": "/api/bots" },
+    { "source": "/api/bots", "destination": "/api/bots" },
+    { "source": "/bots/status", "destination": "/api/status" },
+    { "source": "/bots/reconnect", "destination": "/api/reconnect" },
+    { "source": "/webhook/:bot_token", "destination": "/api/webhook?bot_token=:bot_token" },
+    { "source": "/bots/:bot_token", "destination": "/api/webhook?bot_token=:bot_token" }
+  ]
+}

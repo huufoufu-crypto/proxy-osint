@@ -1,0 +1,13 @@
+{
+  "name": "icmr-telegram-webhook-bot-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Telegram webhook bot powered by https://numinfo.ai.studio API, ready for zero-config Vercel deployment.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
